@@ -1,6 +1,6 @@
 ---
 import { useLocale } from '../i18n';
-import { CHECKOUT_URLS } from '../config/checkout-redirects.mjs';
+import { PRIMARY_CHECKOUT_PATH } from '../config/checkout';
 import { Button } from '@/components/starwind/button';
 import AnimatedThemeSwitch from './AnimatedThemeSwitch.astro';
 import LanguageSwitcher from './LanguageSwitcher.astro';
@@ -35,7 +35,7 @@ const navIcons: Record<NavId, IconName> = {
   support: 'headphones',
 };
 
-const productUrl = CHECKOUT_URLS.primary;
+const productUrl = lp(PRIMARY_CHECKOUT_PATH);
 
 interface Props {
   brandLogoAlt?: string;

@@ -26,5 +26,5 @@ The visual checker is a regression aid, not pixel-perfect certification. If brow
 
 - Keep the original comparison with green checks for this storefront and **X** icons for **Other providers**. Localized **Varies** is the explanatory tooltip/accessibility label; never replace the X with a generic neutral card or assert specific competitor deficiencies without evidence.
 - Keep the current mobile header uncluttered, including the compact wordmark treatment under narrow viewports. Preserve the catalog's concise heading and keep obsolete Limited/scarcity badges out. Align marquee/stat icons to what their localized labels actually mean.
-- Navbar CTA and hero primary CTA use the **direct** main-product referral (`CHECKOUT_URLS.primary`); product cards/details continue using their defined routes. The localized product CTA text is a fixed design feature.
+- Navbar CTA and hero primary CTA use the localized main-product `/go/cheats/` route (`PRIMARY_CHECKOUT_PATH`), per the owner's updated instruction; product cards/details continue using their defined routes. The localized product CTA text is a fixed design feature.
 - Only ask approval when a needed fix would change these protected decisions or another explicit user rule. Routine overflow/functional bugs should be fixed and retested without asking.

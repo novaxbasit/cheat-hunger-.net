@@ -1,8 +1,8 @@
 ---
 import { useLocale } from '../i18n';
-import { CHECKOUT_URLS } from '../config/checkout-redirects.mjs';
+import { PRIMARY_CHECKOUT_PATH } from '../config/checkout';
 
-const { locale, t } = useLocale(Astro.currentLocale);
+const { locale, t, lp } = useLocale(Astro.currentLocale);
 import { getHeroSlides } from '../data/products';
 
 const heroSlides = getHeroSlides(locale);
@@ -53,7 +53,7 @@ const heroMarqueePills = [
         <div class="flex flex-wrap justify-start gap-3 sm:gap-4">
           <Button
             as="a"
-            href={CHECKOUT_URLS.primary}
+            href={lp(PRIMARY_CHECKOUT_PATH)}
             variant="primary"
             size="lg"
             class="rounded-xl"

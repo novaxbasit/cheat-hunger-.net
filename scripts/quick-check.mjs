@@ -47,8 +47,8 @@ for (const { path, destination } of Object.values(SUPPORT_CHANNELS)) {
 // Owner-approved UI contract for the reusable starter.
 const navbar = readFileSync('src/components/Header.astro', 'utf8');
 const hero = readFileSync('src/components/HeroSection.astro', 'utf8');
-assert.match(navbar, /const productUrl = CHECKOUT_URLS\.primary;/, 'Navbar must use direct main referral');
-assert.match(hero, /href=\{CHECKOUT_URLS\.primary\}/, 'Hero CTA must use direct main referral');
+assert.match(navbar, /const productUrl = lp\(PRIMARY_CHECKOUT_PATH\);/, 'Navbar must use localized main /go/ route');
+assert.match(hero, /href=\{lp\(PRIMARY_CHECKOUT_PATH\)\}/, 'Hero CTA must use localized main /go/ route');
 assert.ok(!hero.includes('data-scroll-target="products"'), 'Hero direct CTA must not be intercepted by product-section scroll logic');
 const comparison = readFileSync('src/components/WhySetupSection.astro', 'utf8');
 assert.match(comparison, /Icon name="x"/, 'Comparison must keep X icons');
