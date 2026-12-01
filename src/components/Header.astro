@@ -18,7 +18,13 @@ import BrandWordmark from './BrandWordmark.astro';
 import type { IconName } from './icons/types';
 import type { NavId } from '../i18n/types';
 
-const { t, lp } = useLocale(Astro.currentLocale);
+const { locale, t, lp } = useLocale(Astro.currentLocale);
+const navigationLabels = {
+  en: { primary: 'Primary', mobile: 'Mobile' },
+  es: { primary: 'Navegación principal', mobile: 'Navegación móvil' },
+  de: { primary: 'Hauptnavigation', mobile: 'Mobile Navigation' },
+  fr: { primary: 'Navigation principale', mobile: 'Navigation mobile' },
+}[locale];
 
 const navIcons: Record<NavId, IconName> = {
   products: 'navProducts',
@@ -49,7 +55,7 @@ const { brandLogoAlt } = Astro.props;
       <a
         href={lp('/')}
         class="inline-flex min-w-0 shrink-0 items-center justify-self-start gap-2.5 font-[family-name:var(--font-heading)] text-base font-bold sm:gap-3 sm:text-lg"
-        aria-label={`${t.site.name} home`}
+        aria-label={`${t.site.name} · ${t.common.breadcrumbHome}`}
       >
         <BrandLogo size={32} class="size-8 shrink-0 rounded-md" priority alt={brandLogoAlt} />
         <span class="hidden min-[480px]:inline"><BrandWordmark /></span>
@@ -57,7 +63,8 @@ const { brandLogoAlt } = Astro.props;
 
       <nav
         class="hidden min-w-0 flex-wrap items-center justify-center gap-x-2.5 gap-y-1 justify-self-center lg:flex xl:gap-x-5"
-        aria-label="Primary"
+        aria-label={navigationLabels.primary}
+        data-primary-nav
       >
         {t.nav.map((link) => {
           const headerLabel = link.shortLabel ?? link.label;
@@ -118,7 +125,7 @@ const { brandLogoAlt } = Astro.props;
             side="right"
             class="site-header-sheet w-[min(17.5rem,88vw)] gap-0 overflow-hidden rounded-none border-l p-0 sm:max-w-[17.5rem]"
           >
-            <nav class="flex min-h-0 flex-1 flex-col gap-1 overflow-y-auto overscroll-contain px-4 pb-4 pt-3" aria-label="Mobile">
+            <nav class="flex min-h-0 flex-1 flex-col gap-1 overflow-y-auto overscroll-contain px-4 pb-4 pt-3" aria-label={navigationLabels.mobile} data-mobile-nav>
               {t.nav.map((link) => (
                 <a
                   href={lp(link.href)}

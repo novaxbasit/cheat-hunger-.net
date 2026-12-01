@@ -15,10 +15,11 @@ interface Props {
 }
 
 const { items } = Astro.props;
-const { lp } = useLocale(Astro.currentLocale);
+const { locale, lp } = useLocale(Astro.currentLocale);
+const breadcrumbLabel = { en: 'Breadcrumb', es: 'Ruta de navegación', de: 'Brotkrümelnavigation', fr: 'Fil d’Ariane' }[locale];
 ---
 
-<Breadcrumb class="mb-4">
+<Breadcrumb class="mb-4" aria-label={breadcrumbLabel}>
   <BreadcrumbList>
     {items.map((item, index) => {
       const isLast = index === items.length - 1;

@@ -68,7 +68,7 @@ const productLinks: { label: string; href: string; icon: IconName }[] = [
             </Badge>
           )}
         </p>
-        <nav aria-label="Table of contents">
+        <nav aria-label={b.tocTitle}>
           <ul class="blog-sidebar__toc-list" data-blog-toc>
             {toc.map((item) => (
               <li class:list={[item.level === 'h3' && 'blog-sidebar__toc-item--nested']}>

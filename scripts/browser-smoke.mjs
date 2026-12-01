@@ -58,7 +58,7 @@ await withLocalServer(() => ['scripts/serve.mjs'], { ENABLE_CANONICAL_REDIRECT: 
           assert.equal(await dots.nth(1).getAttribute('aria-selected'), 'true');
           assert.ok(await dots.nth(1).evaluate(dot => dot === document.activeElement));
         }
-        const nav = width < 1024 ? page.locator('nav[aria-label="Mobile"]') : page.locator('nav[aria-label="Primary"]');
+        const nav = width < 1024 ? page.locator('nav[data-mobile-nav]') : page.locator('nav[data-primary-nav]');
         const hrefs = await nav.locator('a[data-nav-link]').evaluateAll(nodes => nodes.map(node => node.getAttribute('href')));
         for (const href of hrefs) {
           await visit(home);
