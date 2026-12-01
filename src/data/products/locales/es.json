@@ -1,0 +1,399 @@
+{
+  "sharedGoodToKnow": "Cloud DMA es necesario para la funcionalidad completa en versiones compatibles y no se describe como incluido. Confirma versión, entrega e instalación antes de comprar.",
+  "sharedLimitations": "El software puede infringir las reglas y provocar sanciones. No se establecen indetectabilidad, protección de cuenta, resultados ni compatibilidad garantizada. Plataforma, controles y comportamiento exacto requieren confirmación.",
+  "acquisitionSteps": [
+    {
+      "num": "01",
+      "title": "Compara las funciones",
+      "desc": "Revisa los módulos y confirma todo comportamiento imprescindible."
+    },
+    {
+      "num": "02",
+      "title": "Comprueba Windows y Cloud DMA",
+      "desc": "Activa las protecciones y revisa los requisitos separados de infraestructura."
+    },
+    {
+      "num": "03",
+      "title": "Confirma versión, entrega y condiciones",
+      "desc": "Consulta compatibilidad e instalación; lee los términos de pago y acceso externos."
+    },
+    {
+      "num": "04",
+      "title": "Usa instrucciones actuales",
+      "desc": "Sigue la guía de tu versión compatible. Aquí no se establecen instalación ni teclas."
+    }
+  ],
+  "systemRequirements": [
+    "Windows 10 o Windows 11 en PC.",
+    "HVCI y Aislamiento del núcleo activados en Seguridad de Windows.",
+    "TPM y Arranque seguro activados en firmware.",
+    "Cloud DMA separado para la funcionalidad completa en versiones compatibles.",
+    "Confirma versión del juego, entrega e instrucciones antes de comprar."
+  ],
+  "gallery": [
+    {
+      "alt": "Imagen aprobada del menú World de HUNGER con Loot / Item ESP, Containers, nombres, distancias y un panel 2D Radar.",
+      "caption": "World: recursos y radar",
+      "captionDesc": "La imagen suministrada muestra opciones de objetos y contenedores junto al radar. Las distancias visibles no son recomendaciones de configuración."
+    },
+    {
+      "alt": "Imagen aprobada del menú Aimbot de HUNGER con teclas de puntería, Smoothness, FOV, Bone, Visible Check y Draw FOV.",
+      "caption": "Aimbot: controles de puntería",
+      "captionDesc": "La imagen suministrada muestra controles y selecciones de ejemplo. No establece valores predeterminados ni rendimiento."
+    },
+    {
+      "alt": "Imagen aprobada del menú Misc de HUNGER con Stream-Proof, teclas de menú y emergencia, configuración y etiquetas Cloud DMA y AWS.",
+      "caption": "Misc: controles y conexiones",
+      "captionDesc": "La imagen muestra controles generales y etiquetas Cloud DMA/AWS. El texto Connected pertenece a la imagen y no indica estado en directo."
+    }
+  ],
+  "tiers": {
+    "elite": {
+      "overview": {
+        "title": "Herramientas HUNGER para recursos, amenazas y combate",
+        "paragraphs": [
+          "La exploración, la recolección y el combate comparten cada expedición de HUNGER. Hunger Cheats reúne ESP de jugadores, ESP de recursos y radar enemigo para evaluar suministros y amenazas. Localizar recursos no establece recogida automática, categorías exactas ni rutas garantizadas.",
+          "El combate destaca aimbot y capas de retroceso separadas. También aparecen Melee, Health, Crafting, Auto-avoidance y Stream-proof. Los nombres identifican módulos anunciados, pero no controles ni comportamiento detallado. Confirma cualquier capacidad imprescindible antes de comprar.",
+          "Se admiten Windows 10 y 11 con HVCI, Aislamiento del núcleo, TPM y Arranque seguro activados. Cloud DMA se requiere por separado para la funcionalidad completa en versiones compatibles. Revisa Hyper-V, virtualización y servicios antes de planificar el entorno."
+        ]
+      },
+      "about": [
+        {
+          "type": "p",
+          "text": "Localiza suministros importantes, interpreta la actividad enemiga y evalúa la asistencia de puntería antes de elegir tu configuración. El producto está dirigido a la experiencia multijugador. El alcance publicado aporta más que las suposiciones basadas en menús de otros juegos."
+        },
+        {
+          "type": "h2",
+          "text": "Información para explorar y afrontar encuentros"
+        },
+        {
+          "type": "p",
+          "text": "El [ESP de recursos](/blog/hunger-resource-esp/) señala recursos y objetos esenciales para orientar la búsqueda de materiales. El ESP de jugadores y el radar atienden la percepción de enemigos. No se especifican datos de marcadores, distancias, alcance ni presentación del radar. Saber dónde hay un recurso no determina si conviene acercarse."
+        },
+        {
+          "type": "h2",
+          "text": "Asistencia de combate con límites claros"
+        },
+        {
+          "type": "p",
+          "text": "Aimbot se anuncia para precisión y las capas de retroceso se nombran aparte. No se documentan huesos objetivo, campo de visión, suavizado, modos ni tecla de activación. Melee figura por separado y no promete aimbot cuerpo a cuerpo, alcance ampliado o ataques automáticos."
+        },
+        {
+          "type": "h2",
+          "text": "Otros módulos que conviene evaluar"
+        },
+        {
+          "type": "p",
+          "text": "Health, Crafting y Auto-avoidance aparecen sin mecanismos detallados. No se establecen cambios de salud, fabricación automática ni qué evita Auto-avoidance. [Stream-proof](/blog/stream-proof-overlay-limits/) sugiere comportamiento de captura, pero aplicaciones compatibles y fiabilidad quedan sin confirmar. Consulta esos puntos con soporte."
+        }
+      ],
+      "body": [
+        {
+          "type": "h2",
+          "text": "Primero, los ajustes de Windows"
+        },
+        {
+          "type": "p",
+          "text": "Utiliza Windows 10/11 con [HVCI y Aislamiento del núcleo](/blog/hunger-windows-requirements/) activados, además de TPM y Arranque seguro. Son requisitos del producto, no del hardware mínimo del juego ni una garantía para toda instalación. Mantén esas protecciones; resuelve con soporte cualquier consejo contradictorio."
+        },
+        {
+          "type": "h2",
+          "text": "Cloud DMA requiere una decisión separada"
+        },
+        {
+          "type": "p",
+          "text": "La funcionalidad completa en versiones compatibles necesita [Cloud DMA](/cloud-dma/). Su ficha describe Hyper-V en un solo PC con virtualización, memoria y conectividad propias. GREENWARD, Static Server y AWS son compras adicionales necesarias. No supongas que la licencia principal incluye esos servicios."
+        },
+        {
+          "type": "h2",
+          "text": "Antes de continuar al pago"
+        },
+        {
+          "type": "p",
+          "text": "Confirma versión actual de HUNGER, plataforma, condiciones de acceso, entrega e instrucciones. No se documentan teclas del cargador, configuraciones guardadas ni secuencia de instalación. El botón abre el pago externo, donde aparecen opciones y términos vigentes."
+        },
+        {
+          "type": "h2",
+          "text": "Actualizaciones y consecuencias de cuenta"
+        },
+        {
+          "type": "p",
+          "text": "La descripción menciona actualizaciones regulares sin calendario. Un cambio del juego o sistema antitrampas puede alterar el comportamiento. Pide confirmación para la versión concreta. El software puede infringir las reglas y provocar sanciones incluso si anuncia Stream-proof."
+        }
+      ],
+      "goodToKnow": "Cloud DMA es necesario para la funcionalidad completa en versiones compatibles y no se describe como incluido. Confirma versión, entrega e instalación antes de comprar.",
+      "limitations": "El software puede infringir las reglas y provocar sanciones. No se establecen indetectabilidad, protección de cuenta, resultados ni compatibilidad garantizada. Plataforma, controles y comportamiento exacto requieren confirmación.",
+      "acquisitionTitle": "Cómo elegir Hunger Cheats",
+      "fullFeatures": [
+        "ESP de jugadores",
+        "ESP de recursos",
+        "Radar enemigo",
+        "Aimbot",
+        "Capas de retroceso separadas (detalles pendientes)",
+        "Melee (alcance pendiente)",
+        "Health (alcance pendiente)",
+        "Crafting (alcance pendiente)",
+        "Auto-avoidance (alcance pendiente)",
+        "Stream-proof (compatibilidad de captura pendiente)"
+      ]
+    }
+  },
+  "utilities": {
+    "hwid-spoofer": {
+      "body": [
+        {
+          "type": "h2",
+          "text": "Restricciones vinculadas al equipo"
+        },
+        {
+          "type": "p",
+          "text": "Los campos indicados incluyen números de serie de disco, direcciones MAC, identificadores GPU y huellas relacionadas. Cambiarlos no modifica el registro de sanciones ni establece permiso para volver a un servicio. Guarda el error y consulta primero la información oficial del juego."
+        },
+        {
+          "type": "h2",
+          "text": "Familias antitrampas indicadas"
+        },
+        {
+          "type": "p",
+          "text": "El catálogo nombra Vanguard, Easy Anti-Cheat, BattlEye, Ricochet, ACE y Javelin. Una familia no confirma cada título o versión. Verifica juego y configuración exactos; no deduzcas cobertura HUNGER de otras entradas."
+        },
+        {
+          "type": "h2",
+          "text": "Limpieza incluida con la licencia"
+        },
+        {
+          "type": "p",
+          "text": "Se incluye un limpiador de rastros. Obtén las instrucciones vigentes para el orden de cambios y limpieza. Revisa la persistencia y preparación necesarias antes de usar controles de firmware. Una captura no sustituye la guía."
+        },
+        {
+          "type": "h2",
+          "text": "Requisitos de este PC"
+        },
+        {
+          "type": "p",
+          "text": "Windows 10/11 de 64 bits, administrador e internet, con HVCI, Aislamiento del núcleo, TPM y Arranque seguro activados. La utilidad no garantiza recuperación de cuenta ni protección de sanciones."
+        }
+      ],
+      "overview": {
+        "title": "Un refresco cuando el bloqueo es este PC",
+        "paragraphs": [
+          "Utilidad separada para cambiar identificadores de disco, direcciones MAC, GPU y huellas relacionadas, con limpiador de rastros incluido. Su propósito se refiere a la identidad del dispositivo, no a eliminar una sanción almacenada en la cuenta.",
+          "Empieza por un diagnóstico confirmado. Un fallo de acceso no prueba una restricción de hardware. Confirma título y requisitos actuales antes de comprar. El resumen de HUNGER no establece cobertura ni dependencia de esta utilidad. Consulta la [diferencia entre dispositivo y cuenta](/blog/hwid-spoofer-account-and-device/) antes de elegir una utilidad de hardware."
+        ]
+      },
+      "goodToKnow": "Confirma título, hardware e instrucciones antes de cambiar identificadores. Esta licencia y su limpiador son independientes de Hunger Cheats.",
+      "limitations": "No elimina sanciones de cuenta. Los cambios pueden infringir reglas y la compatibilidad puede variar. No se establece cobertura de HUNGER.",
+      "acquisitionTitle": "Pedido de esta licencia HWID",
+      "acquisitionSteps": [
+        {
+          "num": "01",
+          "title": "Compare su título con la lista",
+          "desc": "Confirma con soporte el título exacto y su versión actual. El resumen HUNGER no establece cobertura de esta utilidad separada."
+        },
+        {
+          "num": "02",
+          "title": "Elija 31 días o lifetime",
+          "desc": "Cualquier licencia incluye el panel del operador y el limpiador de rastros."
+        },
+        {
+          "num": "03",
+          "title": "Configure Windows antes de la primera suplantación",
+          "desc": "En Seguridad de Windows, active HVCI y Core Isolation. En firmware, active TPM y Secure Boot. Haga ambos antes de la primera sesión. También se requieren derechos de administrador en este PC para la suplantación y el limpiador."
+        },
+        {
+          "num": "04",
+          "title": "Cambie IDs, limpie e inicie",
+          "desc": "El orden de la guía del portal es el cambio de identificador, luego la limpieza incluida, luego el cliente del juego."
+        }
+      ],
+      "systemRequirements": [
+        "Windows 10 u 11, 64 bits.",
+        "En Seguridad de Windows, HVCI y Core Isolation activos.",
+        "Derechos de administrador para la suplantación y el limpiador.",
+        "Internet estable para activación y actualizaciones.",
+        "TPM y Secure Boot activos en BIOS/UEFI."
+      ],
+      "gallery": [
+        {
+          "alt": "Ventana Device que lista DISK, MOBO, Display, UUID, GPU y Network como changed o unchanged.",
+          "caption": "Filas de comprobación de series",
+          "captionDesc": "Tras un ciclo de suplantación, cada fila indica si ese valor de hardware cambió."
+        },
+        {
+          "alt": "Ventana Device con Permanent Spoof, GPU spoof activo, ethernet apagado y un campo seed.",
+          "caption": "Controles de firmware",
+          "captionDesc": "Desde esta pantalla de firmware puede activar suplantación de GPU o ethernet, escribir una semilla y aplicar un cambio permanente."
+        }
+      ]
+    },
+    "skin-changer": {
+      "body": [
+        {
+          "type": "h2",
+          "text": "Qué dibuja el cliente"
+        },
+        {
+          "type": "p",
+          "text": "La biblioteca incluye acabados, atuendos y estilos de cuchillo en títulos compatibles. Un cliente ligero los dibuja durante la sesión; la lista vigente determina qué está disponible."
+        },
+        {
+          "type": "h2",
+          "text": "Solo en tu pantalla"
+        },
+        {
+          "type": "p",
+          "text": "No es un derecho de inventario. No otorga propiedad ni capacidad de intercambio y no se espera que otros lo vean. Cerrar el cliente elimina las vistas. Distingue esta utilidad de comprar un cosmético real."
+        },
+        {
+          "type": "h2",
+          "text": "La cobertura puede cambiar"
+        },
+        {
+          "type": "p",
+          "text": "Confirma título, versión y categoría antes de pagar. Los parches pueden cambiar la lista. El resumen HUNGER no establece integración cosmética. Un cliente de terceros puede infringir reglas y provocar sanciones."
+        },
+        {
+          "type": "h2",
+          "text": "Preparación del PC"
+        },
+        {
+          "type": "p",
+          "text": "Windows 10/11 con HVCI, Aislamiento del núcleo, TPM y Arranque seguro activados, internet y acceso al cargador tras comprar. Revisa entrega y licencia actuales. Es independiente de Hunger Cheats y Cloud DMA."
+        }
+      ],
+      "overview": {
+        "title": "Acabados dibujados aquí, no comprados uno a uno",
+        "paragraphs": [
+          "Dibuja acabados de armas, atuendos y cuchillos localmente en juegos compatibles. Ofrece una biblioteca de vistas en tu pantalla sin comprar cada objeto real. La vista sigue siendo una [representación del cliente](/blog/skin-changer-local-cosmetics/).",
+          "No se establece compatibilidad HUNGER. Confirma título y categoría antes de comprar esta utilidad separada. Una vista no crea propiedad, inventario ni objetos transferibles."
+        ]
+      },
+      "goodToKnow": "Las vistas no añaden objetos al inventario. Confirma cobertura; Skin Changer no está documentado como parte de Hunger Cheats.",
+      "limitations": "No se espera visibilidad para otros. Las vistas desaparecen al cerrar y no se intercambian. Los parches afectan cobertura; las sanciones siguen siendo posibles. HUNGER sin confirmar.",
+      "acquisitionTitle": "Antes del cliente cosmético",
+      "acquisitionSteps": [
+        {
+          "num": "01",
+          "title": "Pregunte si su juego sigue listado",
+          "desc": "Los títulos principales están cubiertos, y un parche puede mover esa lista. Envíe al soporte el nombre del juego antes del pago y pregunte si esos cosméticos siguen listados."
+        },
+        {
+          "num": "02",
+          "title": "Elija cuánto dura la licencia cosmética",
+          "desc": "La biblioteca en sí no cambia con el plazo. Las opciones, condiciones de acceso y precios actuales aparecen al pagar."
+        },
+        {
+          "num": "03",
+          "title": "Prepare Windows para el cliente cosmético",
+          "desc": "Antes de la primera sesión, Seguridad de Windows necesita HVCI y Core Isolation. El firmware necesita TPM y Secure Boot."
+        },
+        {
+          "num": "04",
+          "title": "Elija aspectos dentro del cliente",
+          "desc": "Cuando el portal haya entregado acceso, abra el cliente ligero. Para esa sesión, elija un skin de arma, un atuendo o una variante de cuchillo."
+        }
+      ],
+      "systemRequirements": [
+        "Windows 10 u 11, 64 bits.",
+        "Core Isolation y HVCI activos en Seguridad de Windows.",
+        "Secure Boot y TPM activos en BIOS/UEFI.",
+        "Internet, más acceso al cargador, tras la compra."
+      ],
+      "gallery": [
+        {
+          "alt": "Escudo Skin Changer con rifles cruzados, revólveres y destellos de estrella.",
+          "caption": "Marca cosmética",
+          "captionDesc": "Acabados de armas, atuendos de personaje y estilos de cuchillo se dibujan solo en su pantalla."
+        }
+      ]
+    },
+    "cloud-dma": {
+      "body": [
+        {
+          "type": "h2",
+          "text": "Hyper-V en un solo PC"
+        },
+        {
+          "type": "p",
+          "text": "El instalador prepara Hyper-V y activa el servicio mediante conexión cifrada. La infraestructura tiene requisitos propios de edición Windows, virtualización y conexión. No demuestra método interno de lectura, rendimiento o detección de HUNGER."
+        },
+        {
+          "type": "h2",
+          "text": "Compras necesarias antes de pagar"
+        },
+        {
+          "type": "p",
+          "text": "GREENWARD, Static Server y AWS se requieren y compran por separado. Revisa acceso y condiciones de cada servicio. El acceso de por vida de Cloud DMA no hace gratuitos los demás servicios ni determina su facturación."
+        },
+        {
+          "type": "h2",
+          "text": "Windows, memoria y conectividad"
+        },
+        {
+          "type": "p",
+          "text": "Windows 10/11 de 64 bits con Hyper-V; se recomiendan Pro, Enterprise o Education. Virtualización de CPU activada, mínimo 8 GB de RAM y 16 GB recomendados. HVCI, Aislamiento del núcleo, TPM y Arranque seguro activados y banda ancha estable."
+        },
+        {
+          "type": "h2",
+          "text": "Confirma la versión HUNGER"
+        },
+        {
+          "type": "p",
+          "text": "Cloud DMA es necesario para la funcionalidad completa en versiones compatibles. No se detallan funciones sin él ni pasos de integración. Consulta configuración actual. Dispositivos DMA externos y segundo PC físico quedan fuera del alcance."
+        }
+      ],
+      "overview": {
+        "title": "Cloud DMA en un PC con Windows",
+        "paragraphs": [
+          "Infraestructura separada necesaria para la funcionalidad completa de [Hunger Cheats](/cheats/) en versiones compatibles. Usa Hyper-V en el PC de juego con instalación guiada y activación cifrada, sin un segundo ordenador físico.",
+          "GREENWARD, Static Server y AWS son compras adicionales necesarias. La licencia principal no establece inclusión de Cloud DMA ni servicios. Confirma integración e instrucciones de tu versión HUNGER. La [guía de dependencia Cloud DMA para HUNGER](/blog/hunger-cloud-dma-dependency/) distingue la licencia principal del entorno necesario."
+        ]
+      },
+      "goodToKnow": "GREENWARD, Static Server y AWS son necesarios y se compran por separado.",
+      "limitations": "Infraestructura de un solo PC. No cubre configuraciones con dispositivo DMA externo o segundo ordenador físico.",
+      "acquisitionTitle": "Configuración",
+      "acquisitionSteps": [
+        {
+          "num": "01",
+          "title": "Comprueba Windows y el firmware",
+          "desc": "Confirma que tu edición de Windows admite Hyper-V y activa la virtualización en el firmware."
+        },
+        {
+          "num": "02",
+          "title": "Revisa las compras adicionales",
+          "desc": "Compra GREENWARD, Static Server y AWS por separado."
+        },
+        {
+          "num": "03",
+          "title": "Elige el acceso de por vida",
+          "desc": "Las opciones, condiciones de acceso y precios actuales aparecen al pagar."
+        },
+        {
+          "num": "04",
+          "title": "Ejecuta la instalación guiada",
+          "desc": "Instala el entorno Hyper-V y actívalo con una conexión estable."
+        }
+      ],
+      "systemRequirements": [
+        "Windows 10 u 11 de 64 bits con Hyper-V disponible. Se recomienda Pro, Enterprise o Education.",
+        "Intel VT-x o AMD-V activado en el firmware, con TPM y arranque seguro.",
+        "HVCI y aislamiento del núcleo activos en Seguridad de Windows.",
+        "Al menos 8 GB de RAM. Se recomiendan 16 GB.",
+        "Banda ancha estable para la activación y la conexión al servicio."
+      ],
+      "fullFeatures": [
+        "Configuración en un solo PC",
+        "Instalación guiada de Hyper-V",
+        "Activación cifrada",
+        "Acceso de por vida"
+      ],
+      "gallery": [
+        {
+          "alt": "Icono de Cloud DMA con una nube brillante de color morado y azul",
+          "caption": "Configuración en un solo PC",
+          "captionDesc": "Hyper-V se ejecuta en el PC y se conecta al servicio para la activación."
+        }
+      ]
+    }
+  }
+}

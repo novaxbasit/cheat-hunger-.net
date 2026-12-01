@@ -1,0 +1,54 @@
+{
+  "/": {
+    "title": "Hunger Cheats: ESP, Aimbot und Ressourcenradar für Windows",
+    "description": "Spieler-ESP, Ressourcen-ESP, Aimbot und Feindradar für HUNGER. Windows 10/11 und separates Cloud DMA vor dem Kauf prüfen."
+  },
+  "/cheats/": {
+    "title": "Hunger-Cheat-Funktionen, Windows-Anforderungen und Cloud DMA",
+    "description": "ESP, Ressourcen, Aimbot und Radar mit ihren Grenzen erklärt. Windows 10/11, aktivierte Schutzfunktionen und separates Cloud DMA sind nötig."
+  },
+  "/hwid-spoofer/": {
+    "title": "HWID Spoofer | Kennungen, Cleaner und Anforderungen",
+    "description": "Separates Kennungswerkzeug mit Cleaner. Titel und Gerät vor dem Kauf bestätigen."
+  },
+  "/products/": {
+    "title": "Hunger-Cheats-Produkte | Software und separate Hilfsprogramme",
+    "description": "Hunger Cheats und drei separate Hilfsprogramme. Jede Seite erklärt Zweck, Voraussetzungen und Kaufweg."
+  },
+  "/skin-changer/": {
+    "title": "Skin Changer | Lokale Kosmetik für unterstützte Spiele",
+    "description": "Lokale kosmetische Vorschauen in unterstützten Spielen. HUNGER-Abdeckung ist nicht dokumentiert."
+  },
+  "/blog/": {
+    "title": "HUNGER-Ratgeber und Hilfsprogramme",
+    "description": "Funktionen, Windows-Prüfungen und Grenzen separater Produkte."
+  },
+  "/forum/": {
+    "title": "HUNGER-Forum | Redaktionelle Beispieldiskussionen",
+    "description": "15 redaktionell erstellte Beispieldiskussionen mit erfundenen Nutzernamen, keine echten Nutzerbeiträge oder Kundenerfahrungen. Englischer Wortlaut und bereitgestellte Daten bleiben erhalten. Meinungen und Vermutungen sind unbestätigt und kein Produktbeleg. Nur lesbar."
+  },
+  "/faq/": {
+    "title": "FAQ: HUNGER-Anforderungen und Kauf",
+    "description": "Windows, separates Cloud DMA, Funktionsgrenzen und externer Checkout."
+  },
+  "/terms/": {
+    "title": "AGB",
+    "description": "Der externe Anbieter regelt Zahlung, Lizenz, Bereitstellung und Erstattungen. Diese Website verarbeitet keine Kartendaten."
+  },
+  "/privacy/": {
+    "title": "Datenschutz | Analytics, Cookies und Tickets",
+    "description": "Was {siteDomain} in Analytics erfasst, welche Cookies gesetzt werden und wie lange ein Support-Ticket Ihre E-Mail behält."
+  },
+  "/about/": {
+    "title": "Über Hunger Cheats",
+    "description": "Über Hunger Cheats auf cheathunger.net: unabhängige Produktinformationen zu HUNGER, Kaufhilfen und klare Anforderungen vor dem externen Checkout."
+  },
+  "/support/": {
+    "title": "Support | Loader, Bestellungen und Setup-Hilfe",
+    "description": "Eröffnen Sie ein Ticket bei Bestell- oder Einrichtungsproblemen und finden Sie Anleitungen sowie Antworten zu Zahlungen und Kontozugriff."
+  },
+  "/cloud-dma/": {
+    "title": "Cloud DMA auf einem Windows-PC",
+    "description": "Cloud DMA kann GREENWARD, Static Server und AWS als separate Käufe erfordern. Prüfe die Voraussetzungen und den aktuellen Preis beim Checkout."
+  }
+}

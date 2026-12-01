@@ -1,0 +1,72 @@
+[
+  {
+    "id": "status",
+    "q": "Wie prüfe ich die aktuelle HUNGER-Kompatibilität?",
+    "a": "Lass dir vor Kauf oder Nutzung den genau unterstützten Spielstand vom Support bestätigen. Die Beschreibung nennt weder einen Live-Status noch feste Update-Fristen."
+  },
+  {
+    "id": "after-buy",
+    "q": "Was sollte ich vor dem Kauf klären?",
+    "a": "Kläre Bereitstellung, Zugangsbedingungen und aktuelle Installationsanleitung. Loader, Menütaste und Installationsfolge sind nicht dokumentiert. Die Kaufoptionen stehen im externen Checkout."
+  },
+  {
+    "id": "ban-risk",
+    "q": "Kann Hunger Cheats zu einer Sperre führen?",
+    "a": "Ja. Cheat-Software kann gegen die Spielbedingungen verstoßen und Kontosanktionen auslösen. Es gibt keine Garantie für Unerkennbarkeit oder Schutz vor Sperren. Stream-proof beseitigt dieses Risiko nicht."
+  },
+  {
+    "id": "platforms",
+    "q": "Welche Windows-Versionen und Einstellungen sind nötig?",
+    "a": "Windows 10 und 11 werden unterstützt. HVCI, Kernisolierung, TPM und Sicherer Start müssen aktiviert sein. Für den vollen Funktionsumfang auf unterstützten Builds ist zusätzlich Cloud DMA erforderlich."
+  },
+  {
+    "id": "license-move",
+    "q": "Ist Cloud DMA in Hunger Cheats enthalten?",
+    "a": "Cloud DMA ist als separate Voraussetzung für den vollen Funktionsumfang auf unterstützten Builds beschrieben. Eine Bündelung wird nicht genannt. Lies die Produktseite und kläre alle Zusatzkäufe vor der Zahlung."
+  },
+  {
+    "id": "products-page",
+    "q": "Wo kann ich die Produkte vergleichen?",
+    "a": "Die <a href=\"/products/\">Produktübersicht</a> zeigt Hunger Cheats und die separaten Hilfsprogramme. HWID Spoofer und Skin Changer sind weder dokumentierte HUNGER-Abhängigkeiten noch für HUNGER bestätigte Produkte."
+  },
+  {
+    "id": "what-is-esp",
+    "q": "Was zeigt Ressourcen-ESP?",
+    "a": "Es soll Ressourcen und wichtige Gegenstände markieren. Kategorien, Filter, Reichweite und Sammelverhalten sind nicht dokumentiert. Lies die <a href=\"/cheats/\">Funktionsdetails</a>, bevor du bestimmte Anzeigen voraussetzt."
+  },
+  {
+    "id": "esp-vs-aim",
+    "q": "Bedeutet das Melee-Modul einen Nahkampf-Aimbot?",
+    "a": "Nicht zwingend. Aimbot und Melee sind getrennte Funktionsbezeichnungen. Erhöhte Reichweite, automatische Angriffe, Timing-Hilfe oder Nahkampf-Zielwahl sind nicht dokumentiert."
+  },
+  {
+    "id": "stream-proof",
+    "q": "Bleibt das Stream-proof-Overlay garantiert verborgen?",
+    "a": "Aufnahmemethoden und Zuverlässigkeit sind nicht dokumentiert. Kläre Anwendung und Aufnahmemodus mit dem Support. Overlay-Sichtbarkeit ist von der Durchsetzung der Spielregeln getrennt."
+  },
+  {
+    "id": "cloud-dma-what",
+    "q": "Was stellt Cloud DMA bereit?",
+    "a": "Eine Hyper-V-Umgebung auf einem PC mit geführter Installation und verschlüsselter Aktivierung. Lies die <a href=\"/cloud-dma/\">Cloud-DMA-Voraussetzungen</a> und kläre die HUNGER-Einbindung."
+  },
+  {
+    "id": "cloud-dma-requires",
+    "q": "Welche Zusatzkäufe benötigt Cloud DMA?",
+    "a": "GREENWARD, Static Server und AWS sind erforderlich und separat zu kaufen. Hinzu kommen Hyper-V, aktivierte CPU-Virtualisierung, mindestens 8 GB RAM und stabiles Breitband; 16 GB RAM werden empfohlen."
+  },
+  {
+    "id": "hwid-when",
+    "q": "Entfernt HWID Spoofer eine Kontosanktion?",
+    "a": "Nein. Das separate Hilfsprogramm ändert aufgeführte Gerätekennungen und enthält einen Cleaner. Es bearbeitet keine Kontosanktion. Kläre Fehlerursache und Titelabdeckung vor dem Kauf."
+  },
+  {
+    "id": "skin-visible",
+    "q": "Fügt Skin Changer echte Inventargegenstände hinzu?",
+    "a": "Nein. Es zeigt lokale kosmetische Vorschauen in unterstützten Spielen. Sie sind nicht handelbar und für andere Spieler voraussichtlich nicht sichtbar. HUNGER-Unterstützung ist nicht dokumentiert."
+  },
+  {
+    "id": "blog-vs-cheats",
+    "q": "Wo stehen die vollständigen Produktangaben?",
+    "a": "Die <a href=\"/cheats/\">HUNGER-Produktseite</a> erklärt Funktionen und Kaufvoraussetzungen. Ratgeber beantworten einzelne Fragen und belegen keine undokumentierten Fähigkeiten."
+  }
+]

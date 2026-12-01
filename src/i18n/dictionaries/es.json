@@ -1,0 +1,938 @@
+{
+  "site": {
+    "name": "{siteName}",
+    "domain": "{siteDomain}",
+    "title": "Hunger Cheats: ESP, aimbot y radar de recursos para Windows",
+    "description": "Explora ESP de jugadores y recursos, aimbot y radar enemigo para HUNGER. Revisa Windows 10/11 y Cloud DMA por separado antes de comprar."
+  },
+  "nav": [
+    {
+      "id": "products",
+      "href": "/products/",
+      "label": "Productos",
+      "shortLabel": "Productos",
+      "sheetLabel": "Ver productos"
+    },
+    {
+      "id": "blog",
+      "href": "/blog/",
+      "label": "Blog",
+      "sheetLabel": "Leer el blog"
+    },
+    {
+      "id": "forum",
+      "href": "/forum/",
+      "label": "Foro",
+      "sheetLabel": "Abrir el foro"
+    },
+    {
+      "id": "faq",
+      "href": "/faq/",
+      "label": "FAQ",
+      "sheetLabel": "Preguntas antes de comprar"
+    },
+    {
+      "id": "support",
+      "href": "/support/",
+      "label": "Soporte",
+      "sheetLabel": "Obtener ayuda"
+    }
+  ],
+  "hero": {
+    "status": "Son requisitos anunciados del producto, no una garantía para todas las configuraciones.",
+    "eyebrow": "Sé el cazador, nunca la presa",
+    "titleLead": "Hunger ",
+    "titleAccent": "Cheats",
+    "subtitle": "Encuentra recursos importantes, sigue a los enemigos y evalúa la precisión del aimbot en HUNGER para Windows. Consulta los ajustes de seguridad y el requisito separado de Cloud DMA.",
+    "ctaPrimary": "Ver productos",
+    "metrics": [
+      {
+        "strong": "10 / 11",
+        "label": "Windows compatible"
+      },
+      {
+        "strong": "ESP",
+        "label": "Jugadores y recursos"
+      },
+      {
+        "strong": "Necesario",
+        "label": "Cloud DMA"
+      },
+      {
+        "strong": "Activados",
+        "label": "Ajustes de seguridad"
+      }
+    ],
+    "statusPills": [
+      "ESP de jugadores",
+      "ESP de recursos",
+      "Aimbot",
+      "Radar enemigo",
+      "Capas de retroceso",
+      "Melee",
+      "Health",
+      "Crafting",
+      "Auto-avoidance",
+      "Stream-proof",
+      "Cloud DMA necesario"
+    ]
+  },
+  "features": {
+    "eyebrow": "Características",
+    "title": "Más información en cada expedición",
+    "subtitle": "Herramientas para localizar suministros, identificar amenazas y evaluar el combate. Consulta el alcance y los requisitos en la página del producto.",
+    "items": [
+      {
+        "title": "ESP de jugadores",
+        "subtitle": "Información de enemigos.",
+        "desc": "El ESP de jugadores aporta información sobre amenazas. Los marcadores y datos concretos no están documentados.",
+        "bullets": [
+          "Percepción de jugadores",
+          "Módulo Enemy",
+          "Multijugador",
+          "Visualización por confirmar"
+        ],
+        "tags": [
+          "Percepción de jugadores",
+          "Módulo Enemy",
+          "Multijugador"
+        ],
+        "bento": "sm:col-span-2 lg:col-span-12 lg:col-start-1 lg:row-start-1"
+      },
+      {
+        "title": "ESP de recursos",
+        "subtitle": "Encuentra lo importante.",
+        "desc": "Localiza recursos y objetos esenciales para orientar la búsqueda. La recogida y la elección del trayecto siguen siendo decisiones tuyas.",
+        "bullets": [
+          "Ubicación de recursos",
+          "Objetos importantes",
+          "Ayuda a la búsqueda",
+          "Recolección manual no especificada"
+        ],
+        "tags": [
+          "Ubicación de recursos",
+          "Objetos importantes",
+          "Ayuda a la búsqueda"
+        ],
+        "bento": "sm:col-span-2 lg:col-span-8 lg:col-start-1 lg:row-start-2"
+      },
+      {
+        "title": "Aimbot",
+        "subtitle": "Precisión a distancia.",
+        "desc": "Se anuncia para la precisión en combate. No se documentan selección de objetivos, suavizado ni controles de activación.",
+        "bullets": [
+          "Asistencia de puntería",
+          "Combate",
+          "Windows PC",
+          "Ajustes por confirmar"
+        ],
+        "tags": [
+          "Asistencia de puntería",
+          "Combate",
+          "Windows PC"
+        ],
+        "bento": "sm:col-span-2 lg:col-span-6 lg:col-start-1 lg:row-start-3"
+      },
+      {
+        "title": "Capas de retroceso",
+        "subtitle": "Capacidad separada.",
+        "desc": "Se anuncian capas de retroceso independientes. No se especifican intensidad ni controles, y no se promete eliminarlo por completo.",
+        "bullets": [
+          "Retroceso anunciado",
+          "Capacidad separada",
+          "Sin promesa de retroceso cero",
+          "Detalles antes de comprar"
+        ],
+        "tags": [
+          "Retroceso anunciado",
+          "Capacidad separada",
+          "Sin promesa de retroceso cero"
+        ],
+        "bento": "sm:col-span-2 lg:col-span-6 lg:col-start-7 lg:row-start-3"
+      },
+      {
+        "title": "Radar enemigo",
+        "subtitle": "Información de amenazas.",
+        "desc": "Se anuncia un radar para la percepción de enemigos. No se aclara si tiene panel propio o forma parte del ESP.",
+        "bullets": [
+          "Percepción de enemigos",
+          "Radar",
+          "Decisiones de supervivencia",
+          "Pantalla por confirmar"
+        ],
+        "tags": [
+          "Percepción de enemigos",
+          "Radar",
+          "Decisiones de supervivencia"
+        ],
+        "bento": "sm:col-span-2 lg:col-span-8 lg:row-span-2 lg:col-start-1 lg:row-start-4"
+      },
+      {
+        "title": "Melee y Health",
+        "subtitle": "Módulos de combate.",
+        "desc": "Ambos aparecen en la lista sin acciones detalladas. Consulta el comportamiento que necesitas antes de comprar.",
+        "bullets": [
+          "Melee anunciado",
+          "Health anunciado",
+          "Alcance por confirmar",
+          "Sin invulnerabilidad anunciada"
+        ],
+        "tags": [
+          "Melee anunciado",
+          "Health anunciado",
+          "Alcance por confirmar"
+        ],
+        "bento": "sm:col-span-2 lg:col-span-4 lg:row-span-2 lg:col-start-9 lg:row-start-4"
+      },
+      {
+        "title": "Stream-proof",
+        "subtitle": "Límites de captura.",
+        "desc": "Se anuncia una función de superposición para captura. Compatibilidad y fiabilidad deben confirmarse; no protege de sanciones.",
+        "bullets": [
+          "Función de captura",
+          "Límites de grabación",
+          "Compatibilidad por confirmar",
+          "Riesgo de cuenta"
+        ],
+        "tags": [
+          "Función de captura",
+          "Límites de grabación",
+          "Compatibilidad por confirmar"
+        ],
+        "bento": "sm:col-span-2 lg:col-span-6 lg:col-start-1 lg:row-start-6"
+      },
+      {
+        "title": "Crafting",
+        "subtitle": "Planifica materiales.",
+        "desc": "Se anuncian ventajas de fabricación junto a la búsqueda de recursos. No se documentan automatización, recetas ni descuentos de materiales.",
+        "bullets": [
+          "Módulo Crafting",
+          "Recursos",
+          "Mecanismo por confirmar",
+          "Sin recetas confirmadas"
+        ],
+        "tags": [
+          "Módulo Crafting",
+          "Recursos",
+          "Mecanismo por confirmar"
+        ],
+        "bento": "sm:col-span-2 lg:col-span-6 lg:col-start-7 lg:row-start-6"
+      },
+      {
+        "title": "Auto-avoidance",
+        "subtitle": "Confirma su alcance.",
+        "desc": "Es un módulo anunciado sin descripción de qué evita o cómo se activa.",
+        "bullets": [
+          "Módulo anunciado",
+          "Alcance por confirmar",
+          "Controles por confirmar",
+          "Versión compatible"
+        ],
+        "tags": [
+          "Módulo anunciado",
+          "Alcance por confirmar",
+          "Controles por confirmar"
+        ],
+        "bento": "sm:col-span-2 lg:col-span-4 lg:col-start-9 lg:row-start-2"
+      }
+    ]
+  },
+  "whyUs": {
+    "eyebrow": "Por qué nosotros",
+    "title": "Elige con información clara",
+    "subtitle": "Funciones, ajustes de Windows y dependencia separada en un mismo lugar. Las prestaciones de otros proveedores varían; esta tabla no establece sus listas individuales.",
+    "usLabel": "{siteName}",
+    "otherLabel": "Otros proveedores",
+    "rows": [
+      {
+        "title": "Información de jugadores y recursos",
+        "desc": "ESP de jugadores, ESP de recursos y radar responden preguntas distintas durante la exploración."
+      },
+      {
+        "title": "Capacidades de combate",
+        "desc": "Aimbot y capas de retroceso se anuncian por separado. El alcance concreto de Melee debe confirmarse."
+      },
+      {
+        "title": "Requisitos desde el principio",
+        "desc": "Windows 10/11 con HVCI, Aislamiento del núcleo, TPM y Arranque seguro activados."
+      },
+      {
+        "title": "Dependencia separada explicada",
+        "desc": "Cloud DMA es necesario para la funcionalidad completa en versiones compatibles y tiene requisitos propios."
+      },
+      {
+        "title": "Límites claros de funciones",
+        "desc": "Health, Crafting y Auto-avoidance carecen de comportamiento detallado. Confirma cualquier capacidad imprescindible."
+      },
+      {
+        "title": "Compra y soporte accesibles",
+        "desc": "Consulta la ficha completa, sigue al pago externo o utiliza los canales existentes para resolver dudas."
+      }
+    ],
+    "metrics": [
+      {
+        "value": "ESP",
+        "title": "Jugadores y recursos",
+        "desc": "Capacidades de información para amenazas y suministros."
+      },
+      {
+        "value": "10 / 11",
+        "title": "Versiones de Windows",
+        "desc": "Las protecciones indicadas deben estar activadas."
+      },
+      {
+        "value": "Cloud DMA",
+        "title": "Requisito separado",
+        "desc": "Necesario para la funcionalidad completa; no se supone incluido."
+      }
+    ],
+    "variesLabel": "Varía"
+  },
+  "setup": {
+    "eyebrow": "Guía de configuración",
+    "titleLead": "Antes de la primera sesión, revisa",
+    "titleHighlight": "tres puntos esenciales",
+    "intro": "Comprueba Windows, entiende la dependencia y pide instrucciones para tu versión. Aquí no se documentan pasos de instalación ni teclas del menú.",
+    "ctaPrimary": "Ver producto",
+    "ctaSecondary": "Leer la FAQ de configuración",
+    "ctaPrimaryHref": "/cheats/",
+    "ctaSecondaryHref": "/faq/",
+    "steps": [
+      {
+        "step": "Paso 1",
+        "title": "Comprueba Windows",
+        "desc": "Windows 10/11 con HVCI, Aislamiento del núcleo, TPM y Arranque seguro activados."
+      },
+      {
+        "step": "Paso 2",
+        "title": "Cuenta con Cloud DMA",
+        "desc": "Revisa la licencia separada, Hyper-V y los servicios necesarios para la funcionalidad completa."
+      },
+      {
+        "step": "Paso 3",
+        "title": "Confirma versión e instrucciones",
+        "desc": "Solicita a soporte versión compatible, entrega y guía de configuración vigente."
+      }
+    ]
+  },
+  "compatibility": {
+    "eyebrow": "Soporte de plataforma",
+    "title": "Comprueba el PC antes de pagar.",
+    "subtitle": "Son requisitos anunciados del producto, no una garantía para todas las configuraciones.",
+    "items": [
+      "Windows 10 y 11",
+      "HUNGER multijugador",
+      "HVCI activado",
+      "Aislamiento del núcleo activado",
+      "TPM activado",
+      "Arranque seguro activado",
+      "Cloud DMA necesario"
+    ]
+  },
+  "cheats": {
+    "eyebrow": "Producto principal",
+    "title": "Hunger Cheats",
+    "subtitle": "ESP de jugadores y recursos, aimbot, radar enemigo y capas de retroceso anunciadas para HUNGER en Windows.",
+    "viewAll": "Ver detalles del producto",
+    "explore": "Explorar",
+    "items": [
+      {
+        "badge": "Producto principal",
+        "tier": "Privado",
+        "name": "Hunger Cheats",
+        "title": "Hunger Cheats: funciones y requisitos",
+        "desc": "ESP de jugadores y recursos, aimbot, radar enemigo y capas de retroceso anunciadas para HUNGER en Windows.",
+        "homeDesc": "Localiza suministros, sigue la actividad enemiga y evalúa los módulos de combate. Se requieren protecciones de Windows y Cloud DMA por separado.",
+        "heroDesc": "Explora ESP, recursos, aimbot y radar con sus límites. Windows 10/11, protecciones activadas y Cloud DMA separado son necesarios.",
+        "features": [
+          "ESP de jugadores",
+          "ESP de recursos",
+          "Aimbot",
+          "Radar enemigo",
+          "Capas de retroceso",
+          "Crafting"
+        ],
+        "more": 4,
+        "href": "/cheats/",
+        "variant": "essential"
+      }
+    ]
+  },
+  "products": {
+    "eyebrow": "Tienda",
+    "title": "Nuestros productos",
+    "subtitle": "Hunger Cheats y tres utilidades separadas. Cada página explica propósito, requisitos y ruta de compra.",
+    "viewAll": "Ver todos los cheats",
+    "backToCheats": "Volver al producto",
+    "showcaseHeading": "Resumen del producto",
+    "experience": {
+      "eyebrow": "Experiencia",
+      "title": "Capacidades · Antes de comprar",
+      "subtitle": "Las notas explican las funciones anunciadas. La galería muestra imágenes aprobadas de World, Aimbot y Misc; valores y etiquetas de conexión forman parte de las imágenes suministradas.",
+      "previewLabel": "Capas en el juego",
+      "accessDividerTop": "Vista previa",
+      "accessDividerBottom": "Acceso"
+    },
+    "hwidPage": {
+      "showcaseHeading": "Capturas del panel",
+      "overviewSubtitle": "Qué IDs reescribe el panel, qué familias de anti-cheat están listadas y en qué se diferencia una marca de máquina de una sanción de cuenta.",
+      "highlights": {
+        "eyebrow": "De un vistazo",
+        "title": "Qué cubre una actualización de hardware",
+        "desc": "Cambia los identificadores indicados de disco, red y GPU. No elimina sanciones de cuenta ni establece cobertura de HUNGER."
+      },
+      "featuresSection": {
+        "eyebrow": "Filas listadas",
+        "title": "IDs y familias publicadas",
+        "desc": "Cada fila nombra un campo de huella que edita el panel, o una familia de anti-cheat escrita en esta página."
+      },
+      "experience": {
+        "eyebrow": "Tras el pago",
+        "title": "Notas del panel, luego orden del portal",
+        "subtitle": "Los avisos del panel están a la izquierda. La entrega de la licencia y el orden de configuración están a la derecha.",
+        "previewLabel": "Capturas del panel",
+        "accessDividerTop": "Panel",
+        "accessDividerBottom": "Orden"
+      },
+      "highlightsMore": "{count} filas más están en la tabla de funciones más abajo en la página."
+    },
+    "utilityPages": {
+      "skin-changer": {
+        "showcaseHeading": "Fotogramas del cliente",
+        "overviewSubtitle": "Dónde se dibuja el acabado, qué no entra en tu inventario y cómo comprobar un título antes del pago.",
+        "highlights": {
+          "eyebrow": "Biblioteca",
+          "title": "La biblioteca de acabados en este PC",
+          "desc": "Explora acabados, atuendos y cuchillos en tu pantalla. Las vistas no crean objetos de inventario ni cosméticos transferibles."
+        },
+        "featuresSection": {
+          "eyebrow": "Grupos",
+          "title": "Grupos cosméticos",
+          "desc": "Estos tipos de acabado están disponibles cuando la licencia cosmética está activa."
+        },
+        "experience": {
+          "eyebrow": "Cuando llega el acceso",
+          "title": "Capturas, luego acceso al portal",
+          "subtitle": "Las notas de captura quedan a la izquierda. A la derecha: acceso al portal y cómo se configura el menú.",
+          "previewLabel": "Capturas",
+          "accessDividerTop": "Fotogramas",
+          "accessDividerBottom": "Acceso"
+        },
+        "highlightsMore": "{count} filas cosméticas continúan más abajo en esta página."
+      },
+      "cloud-dma": {
+        "showcaseHeading": "Configuración",
+        "overviewSubtitle": "Comprueba Windows, Hyper-V y las compras adicionales antes de hacer el pedido.",
+        "highlights": {
+          "eyebrow": "En resumen",
+          "title": "Cloud DMA en un PC con Windows",
+          "desc": "El instalador prepara el entorno virtual en tu PC y activa el servicio mediante una conexión cifrada."
+        },
+        "featuresSection": {
+          "eyebrow": "Incluido",
+          "title": "Cloud DMA",
+          "desc": "Cloud DMA puede requerir GREENWARD, Static Server y AWS como compras separadas. Consulta los requisitos y el precio vigente al pagar."
+        },
+        "experience": {
+          "eyebrow": "Configuración",
+          "title": "De la compra a la activación",
+          "subtitle": "Comprueba Windows, Hyper-V y las compras adicionales antes de hacer el pedido.",
+          "previewLabel": "Configuración",
+          "accessDividerTop": "Configuración",
+          "accessDividerBottom": "Pedido"
+        },
+        "highlightsMore": "{count} filas de capacidad más están más abajo en esta página."
+      }
+    },
+    "swipeHint": "Desliza para ver más capturas",
+    "checkoutEyebrow": "Pago",
+    "checkoutSelect": "Seleccionar suscripción",
+    "checkoutSingle": "Opción de compra",
+    "checkoutTotal": "Total",
+    "bestValue": "Mejor valor",
+    "planWeekly": "1 semana",
+    "planWeeklyNote": "7 días",
+    "planMonthly": "Mensual",
+    "planLifetime": "De por vida",
+    "planOneTime": "Acceso único",
+    "planPerMonth": "31 días de acceso",
+    "planOneTimeNote": "Acceso ilimitado",
+    "get": "Obtener",
+    "explore": "Explorar",
+    "buyNow": "Ver opciones de compra",
+    "viewDetails": "Ver detalles",
+    "items": [
+      {
+        "badge": "Disponible",
+        "category": "Utilidad de hardware",
+        "title": "HWID Spoofer",
+        "subtitle": "Utilidad separada de identificadores con limpiador. Confirma título y dispositivo antes de comprar.",
+        "desc": "Cambia los identificadores indicados de disco, red y GPU. No elimina sanciones de cuenta ni establece cobertura de HUNGER.",
+        "features": [
+          "Reescritura de serial de disco",
+          "Reescritura de MAC",
+          "Reescritura de ID de GPU",
+          "Limpiador en la licencia"
+        ],
+        "more": 0,
+        "href": "/hwid-spoofer/"
+      },
+      {
+        "badge": "Disponible",
+        "category": "Infraestructura para un PC",
+        "title": "Cloud DMA",
+        "subtitle": "Entorno Hyper-V en un PC con instalación guiada y activación cifrada.",
+        "desc": "Infraestructura separada para la funcionalidad completa de Hunger Cheats en versiones compatibles. GREENWARD, Static Server y AWS se compran aparte.",
+        "features": [
+          "Configuración en un solo PC",
+          "Instalación guiada de Hyper-V",
+          "Activación cifrada",
+          "Acceso de por vida"
+        ],
+        "more": 0,
+        "href": "/cloud-dma/"
+      },
+      {
+        "badge": "Disponible",
+        "category": "Cosméticos en pantalla",
+        "title": "Skin Changer cliente para títulos compatibles",
+        "subtitle": "Vistas cosméticas locales en juegos compatibles. No se documenta cobertura de HUNGER.",
+        "desc": "Explora acabados, atuendos y cuchillos en tu pantalla. Las vistas no crean objetos de inventario ni cosméticos transferibles.",
+        "features": [
+          "Aspectos de acabado de arma",
+          "Aspectos de atuendo",
+          "Aspectos de estilo de cuchillo",
+          "Títulos principales cubiertos"
+        ],
+        "more": 0,
+        "href": "/skin-changer/"
+      }
+    ]
+  },
+  "blog": {
+    "eyebrow": "Blog",
+    "title": "Guías y actualizaciones",
+    "subtitle": "Funciones, comprobaciones de Windows y límites de productos separados.",
+    "latestTitle": "Guías de HUNGER y utilidades",
+    "latestSubtitle": "Filtra por tema para encontrar respuestas concretas.",
+    "filterAll": "Todos los artículos",
+    "emptyFilter": "Ningún artículo coincide con este filtro.",
+    "emptyArchive": "Aún no hay artículos. Las nuevas guías aparecerán aquí.",
+    "viewAll": "Ver todos los artículos",
+    "read": "Leer el artículo completo",
+    "articleActionsAria": "Seguir leyendo",
+    "buyCta": "Explorar Hunger Cheats",
+    "buyHwidCta": "Comprar la licencia HWID",
+    "moreArticles": "Más artículos",
+    "sidebarAria": "Barra lateral del artículo",
+    "tocTitle": "En este artículo",
+    "relatedTitle": "Guías relacionadas",
+    "filterToolbarAria": "Filtrar artículos por tema",
+    "items": []
+  },
+  "workflow": {
+    "eyebrow": "Cómo funciona",
+    "badge": "4 pasos sencillos",
+    "titleBefore": "De los detalles del producto a",
+    "titleHighlight": "una decisión informada.",
+    "subtitle": "Cuatro comprobaciones antes de elegir tu configuración.",
+    "ctaLabel": "Ver producto",
+    "ctaHref": "/cheats/",
+    "ctaSecondary": "FAQ de configuración",
+    "ctaSecondaryHref": "/faq/",
+    "items": [
+      {
+        "num": "01",
+        "phase": "Producto",
+        "title": "Compara las capacidades",
+        "desc": "Lee ESP, recursos, aimbot y radar. Consulta los controles que sean esenciales."
+      },
+      {
+        "num": "02",
+        "phase": "Windows",
+        "title": "Revisa las protecciones",
+        "desc": "Confirma Windows 10/11 con los ajustes de seguridad activados."
+      },
+      {
+        "num": "03",
+        "phase": "Dependencia",
+        "title": "Revisa requisitos separados",
+        "desc": "Cloud DMA es necesario para la funcionalidad completa. Comprueba infraestructura y servicios."
+      },
+      {
+        "num": "04",
+        "phase": "Compra",
+        "title": "Confirma acceso y versión",
+        "desc": "Consulta compatibilidad y entrega; después revisa las condiciones del pago externo."
+      }
+    ]
+  },
+  "support": {
+    "eyebrow": "Soporte",
+    "title": "Soporte de Hunger Cheats",
+    "subtitle": "Recibe ayuda con un pedido, encuentra guías de instalación o consulta las preguntas frecuentes.",
+    "channels": [
+      {
+        "id": "tickets",
+        "title": "Tickets de soporte",
+        "desc": "Inicia sesión para pedir ayuda con un pedido, tu cuenta o la instalación y consultar las respuestas en un solo lugar.",
+        "linkLabel": "Abrir un ticket"
+      },
+      {
+        "id": "documentation",
+        "title": "Guías de instalación",
+        "desc": "Consulta las instrucciones de instalación, encuentra tu clave de licencia y resuelve errores comunes.",
+        "linkLabel": "Ver las guías"
+      },
+      {
+        "id": "faq",
+        "title": "Preguntas frecuentes",
+        "desc": "Encuentra respuestas sobre pagos, entregas, acceso a la cuenta y el estado de tu pedido.",
+        "linkLabel": "Leer la FAQ"
+      }
+    ],
+    "ticketTitle": "Qué incluir en un ticket",
+    "ticketItems": [
+      {
+        "title": "Número de pedido",
+        "desc": "Incluye tu número de pedido si la consulta es sobre el pago o la entrega."
+      },
+      {
+        "title": "Datos de la instalación",
+        "desc": "Para problemas técnicos, indica el nombre del producto y la versión de Windows."
+      },
+      {
+        "title": "Qué ocurrió",
+        "desc": "Describe el paso que falló e incluye el mensaje de error exacto o una captura de pantalla."
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Respuestas claras antes del pago.",
+    "subtitle": "Windows, Cloud DMA separado, límites de funciones y pago externo.",
+    "items": [
+      {
+        "num": "01",
+        "q": "¿Cómo confirmo la compatibilidad actual con HUNGER?",
+        "a": "Consulta con soporte la versión exacta del juego admitida antes de comprar o usar el software. La descripción no establece un estado en tiempo real ni un plazo de actualización."
+      },
+      {
+        "num": "02",
+        "q": "¿Qué debo confirmar antes de pagar?",
+        "a": "Confirma la entrega, las condiciones de acceso y las instrucciones de instalación vigentes. La ficha no documenta un cargador, una tecla de menú ni una secuencia de instalación. Las opciones de compra están en el pago externo."
+      },
+      {
+        "num": "03",
+        "q": "¿Puedo recibir una sanción por usar Hunger Cheats?",
+        "a": "Sí. El software de trampas puede infringir las condiciones del juego y provocar sanciones en la cuenta. No se garantiza indetectabilidad ni protección contra bloqueos. Stream-proof no elimina ese riesgo."
+      },
+      {
+        "num": "04",
+        "q": "¿Qué versiones y ajustes de Windows se requieren?",
+        "a": "Se admiten Windows 10 y 11. HVCI, Aislamiento del núcleo, TPM y Arranque seguro deben estar activados. Cloud DMA también se requiere por separado para la funcionalidad completa en versiones compatibles."
+      },
+      {
+        "num": "05",
+        "q": "¿Cloud DMA está incluido con Hunger Cheats?",
+        "a": "La descripción identifica Cloud DMA como un requisito separado para la funcionalidad completa en versiones compatibles. No dice que esté incluido. Revisa su página y confirma todas las compras adicionales antes de pagar."
+      },
+      {
+        "num": "06",
+        "q": "¿Dónde puedo comparar los productos?",
+        "a": "Abre la <a href=\"/products/\">página de productos</a> para ver Hunger Cheats y las utilidades separadas. HWID Spoofer y Skin Changer no son dependencias documentadas ni productos con compatibilidad confirmada para HUNGER."
+      }
+    ]
+  },
+  "footer": {
+    "homeLink": "{siteName}",
+    "tagline": "ESP de jugadores y recursos, aimbot y radar para HUNGER. Requisitos claros antes del pago externo.",
+    "trademark": "{game} es una marca comercial de su respectivo titular. {siteDomain} no está afiliado ni respaldado por ese titular.",
+    "explore": "Explorar",
+    "exploreLinks": [
+      {
+        "id": "products",
+        "href": "/",
+        "label": "Resumen de funciones",
+        "ariaLabel": "Funciones",
+        "scrollTarget": "features"
+      },
+      {
+        "id": "products",
+        "href": "/products/",
+        "label": "Todos los productos",
+        "ariaLabel": "Todos los productos"
+      },
+      {
+        "id": "products",
+        "href": "/cheats/",
+        "label": "Funciones y módulos del cheat",
+        "ariaLabel": "{cheatProduct}"
+      },
+      {
+        "id": "hwidSpoofer",
+        "href": "/hwid-spoofer/",
+        "label": "Panel HWID",
+        "ariaLabel": "HWID Spoofer"
+      },
+      {
+        "id": "products",
+        "href": "/cloud-dma/",
+        "label": "Cloud DMA",
+        "ariaLabel": "Cloud DMA"
+      },
+      {
+        "id": "products",
+        "href": "/skin-changer/",
+        "label": "Cliente de skins",
+        "ariaLabel": "Skin Changer"
+      },
+      {
+        "id": "blog",
+        "href": "/blog/",
+        "label": "Guías y artículos",
+        "ariaLabel": "Blog"
+      },
+      {
+        "id": "forum",
+        "href": "/forum/",
+        "label": "Foro de la comunidad",
+        "ariaLabel": "Foro"
+      }
+    ],
+    "supportLinks": [
+      {
+        "href": "/faq/",
+        "label": "FAQ antes de comprar",
+        "ariaLabel": "FAQ"
+      },
+      {
+        "href": "/support/",
+        "label": "Contactar soporte",
+        "ariaLabel": "Soporte"
+      }
+    ],
+    "support": "Soporte",
+    "legal": "Legal",
+    "privacy": "Política de privacidad",
+    "terms": "Términos y condiciones",
+    "about": "Acerca de"
+  },
+  "legalPages": {
+    "about": {
+      "title": "Acerca de {siteName}",
+      "description": "Conoce Hunger Cheats, la tienda independiente de cheathunger.net: información de HUNGER, guías de compra y requisitos antes del pago externo.",
+      "sections": [
+        {
+          "heading": "Sobre Hunger Cheats",
+          "paragraphs": [
+            "Hunger Cheats reúne información del producto HUNGER, utilidades separadas y guías en cheathunger.net. El objetivo es entender capacidades, revisar Windows y saber qué se compra aparte.",
+            "Es una tienda independiente sin afiliación al desarrollador o editor del juego. Los nombres no establecen propiedad sobre el juego o sus recursos."
+          ]
+        },
+        {
+          "heading": "Qué puedes explorar",
+          "paragraphs": [
+            "Se anuncian ESP de jugadores y recursos, aimbot, radar y capas de retroceso. Melee, Health, Crafting, Auto-avoidance y Stream-proof también figuran con detalles pendientes.",
+            "Cloud DMA es necesario para la funcionalidad completa en versiones compatibles. HWID Spoofer y Skin Changer son utilidades separadas, sin cobertura HUNGER confirmada."
+          ]
+        },
+        {
+          "heading": "Antes de comprar",
+          "paragraphs": [
+            "Consulta requisitos y confirma con soporte la versión, instalación y cualquier función imprescindible. El pago y las condiciones de acceso se gestionan externamente.",
+            "El uso de trampas puede infringir las condiciones del juego y provocar sanciones. No se garantiza indetectabilidad, compatibilidad ni protección de cuenta."
+          ]
+        }
+      ]
+    },
+    "privacy": {
+      "title": "Política de privacidad",
+      "description": "Analítica, cookies y el correo que envías con un ticket de soporte en {siteDomain}.",
+      "sections": [
+        {
+          "heading": "Información que recopilamos",
+          "paragraphs": [
+            "Si Google Analytics está activo, puede registrar visitas a páginas, tipo de dispositivo, navegador y una región aproximada. El pago y la entrega de la licencia corren en páginas de pago externas. {siteDomain} no guarda números de tarjeta de pago."
+          ]
+        },
+        {
+          "heading": "Cómo usamos los datos",
+          "paragraphs": [
+            "Esos datos muestran qué guías y páginas de producto se usan, para corregir enlaces rotos y páginas pobres. Un ticket de soporte puede conservar el correo y el mensaje hasta cerrar ese asunto."
+          ]
+        },
+        {
+          "heading": "Cookies",
+          "paragraphs": [
+            "Las cookies en este sitio se limitan a analítica. Bloquéalas en el navegador y las páginas siguen cargando."
+          ]
+        },
+        {
+          "heading": "Soporte",
+          "paragraphs": [
+            "Las preguntas de privacidad van por la página de Soporte. Las reglas de compra y reembolso están en Términos y condiciones."
+          ]
+        }
+      ]
+    },
+    "terms": {
+      "title": "Términos y condiciones",
+      "description": "El proveedor de pago externo establece condiciones de pago, licencia, entrega y devoluciones. Este sitio no procesa datos de tarjeta.",
+      "sections": [
+        {
+          "heading": "Uso del sitio",
+          "paragraphs": [
+            "Actualizado: 1 de diciembre de 2026. Estas páginas describen Hunger Cheats y utilidades separadas. Lee requisitos y condiciones del pago externo antes de comprar."
+          ]
+        },
+        {
+          "heading": "Pago y acceso externos",
+          "paragraphs": [
+            "El proveedor de pago externo establece condiciones de pago, licencia, entrega y devoluciones. Este sitio no procesa datos de tarjeta.",
+            "Confirma duración, límites de dispositivo, instalación y disponibilidad antes de pagar. No se promete un plazo de entrega ni un resultado de devolución."
+          ]
+        },
+        {
+          "heading": "Compatibilidad y riesgo",
+          "paragraphs": [
+            "El producto HUNGER anuncia Windows 10/11 con HVCI, Aislamiento del núcleo, TPM y Arranque seguro activados. Cloud DMA se requiere por separado para la funcionalidad completa.",
+            "Los cambios de juego, Windows o sistemas antitrampas pueden afectar al software. Su uso puede infringir reglas y provocar sanciones. No hay garantía de indetectabilidad, continuidad o recuperación de cuenta."
+          ]
+        },
+        {
+          "heading": "Productos separados",
+          "paragraphs": [
+            "Las licencias y dependencias de utilidades son separadas salvo indicación expresa del pago. Confirma cobertura del título para HWID Spoofer y Skin Changer."
+          ]
+        },
+        {
+          "heading": "Soporte",
+          "paragraphs": [
+            "Usa los canales existentes para pedidos y configuración. No publiques contraseñas ni claves de licencia."
+          ]
+        }
+      ]
+    },
+    "support": {
+      "title": "Soporte de {siteName}",
+      "description": "Errores del cargador, restablecimientos de HWID y preguntas de pago se gestionan desde {siteDomain}."
+    }
+  },
+  "common": {
+    "breadcrumbHome": "Inicio",
+    "breadcrumbProducts": "Productos",
+    "breadcrumbBlog": "Blog",
+    "breadcrumbForum": "Foro",
+    "breadcrumbFaq": "FAQ",
+    "breadcrumbAbout": "Acerca de",
+    "breadcrumbPrivacy": "Privacidad",
+    "breadcrumbTerms": "Términos",
+    "breadcrumbSupport": "Soporte",
+    "contactSupport": "Contactar soporte"
+  },
+  "notFound": {
+    "metaDescription": "Esta dirección no es una página en {siteDomain}. Abra la portada o la lista de productos para seguir.",
+    "title": "Página no encontrada",
+    "documentTitle": "Esta dirección no es una página",
+    "body": "Esa dirección no existe. Vuelve al inicio o abre la lista de productos.",
+    "backHome": "Volver al inicio",
+    "viewProducts": "Ver productos",
+    "viewElite": "Ver página del producto"
+  },
+  "pages": {
+    "faq": {
+      "eyebrow": "Centro de ayuda",
+      "title": "FAQ: requisitos y compra de HUNGER",
+      "description": "Windows, Cloud DMA separado, límites de funciones y pago externo.",
+      "schemaName": "FAQ: requisitos y compra de HUNGER",
+      "schemaDescription": "Windows, Cloud DMA separado, límites de funciones y pago externo."
+    },
+    "forum": {
+      "eyebrow": "Foro de la comunidad HUNGER",
+      "title": "Archivo de la comunidad HUNGER",
+      "description": "15 conversaciones de ejemplo creadas editorialmente con nombres ficticios; no son publicaciones reales ni experiencias de clientes. Se conservan el texto original en inglés y las fechas suministradas. Las opiniones y especulaciones no están verificadas ni prueban funciones. Solo lectura.",
+      "exploreGuides": "Explorar las guías",
+      "postsAria": "Publicaciones de la comunidad",
+      "sortAria": "Orden de publicaciones",
+      "sortPopular": "Orden suministrado",
+      "sortLatest": "Más recientes",
+      "sortTop": "Más comentados",
+      "filterAria": "Filtrar discusiones por tema",
+      "filterAll": "Todos los temas",
+      "resultsCount": "conversaciones de ejemplo",
+      "voteAria": "Votación de la discusión",
+      "upvoteAria": "Votar a favor de esta discusión",
+      "downvoteUnavailableAria": "Voto negativo no disponible",
+      "guideTeam": "Equipo de guías de {siteName}",
+      "guideBasedQa": "Preguntas y respuestas basadas en guías",
+      "fromGuide": "De la guía:",
+      "comments": "comentarios",
+      "closedThread": "Hilo cerrado",
+      "closedBy": "Cerrado por archivo",
+      "repliesClosed": "Las respuestas están cerradas",
+      "readDiscussion": "Leer discusión",
+      "empty": "Ninguna discusión coincide. Prueba otra búsqueda o tema.",
+      "emptyArchive": "Aún no hay discusiones. Los hilos nuevos aparecerán aquí.",
+      "categoryGeneral": "General",
+      "categoryGuides": "Guías y builds",
+      "categoryPatch": "Parches",
+      "categoryCommunity": "Comunidad",
+      "categoryLabels": {
+        "HUNGER Discussion": "Discusión HUNGER",
+        "Gameplay Questions": "Preguntas de jugabilidad",
+        "Product Questions": "Preguntas sobre productos",
+        "Setup & Support": "Configuración y soporte",
+        "Game Updates": "Actualizaciones del juego",
+        "Features & Customization": "Funciones y personalización",
+        "Account & PC Questions": "Preguntas de cuenta y PC",
+        "PC Performance & Support": "Rendimiento del PC y soporte",
+        "ESP & Visuals": "ESP y visualización",
+        "Combat": "Combate",
+        "General Discussion": "Discusión general",
+        "Survival Gameplay": "Supervivencia",
+        "Menu & Config": "Menú y configuración",
+        "Setup & Requirements": "Requisitos y preparación"
+      },
+      "paginationAria": "Páginas de discusión",
+      "pagePrevious": "Anterior",
+      "pageNext": "Siguiente",
+      "sidebarTitle": "Comunidad {siteName}",
+      "sidebarIntro": "Ejemplos editoriales, no actividad real. Se conservan conversaciones en inglés y fechas suministradas; respuestas cerradas. Las opiniones no confirman funciones ni menor riesgo.",
+      "statsDiscussions": "conversaciones de ejemplo",
+      "statsTopics": "temas",
+      "exploreAllGuides": "Explorar todas las guías",
+      "communitiesHeading": "Comunidades",
+      "browseRelated": "Ver preguntas y respuestas relacionadas",
+      "browseAllCommunities": "Ver todas las comunidades",
+      "guidelinesHeading": "Normas de la comunidad",
+      "guideline1": "Sé amable y constructivo",
+      "guideline2": "Mantente en el tema y aporta contexto",
+      "guideline3": "Marca spoilers y contenido sensible",
+      "readFullGuidelines": "Leer las normas completas",
+      "sidebarFoot": "Acerca de · Normas · Privacidad · Términos"
+    },
+    "utilities": {
+      "title": "HWID Spoofer",
+      "description": "Los identificadores de hardware se renuevan cuando otros PCs aceptan el inicio de sesión y este lo rechaza al instante.",
+      "viewDetails": "Abrir la página de la utilidad",
+      "includes": "En la licencia:",
+      "schemaName": "HWID Spoofer"
+    }
+  },
+  "ui": {
+    "skipLink": "Saltar al contenido principal",
+    "browseCheatsNav": "Probar ahora",
+    "browseCheatsNavMobile": "Ver producto",
+    "homeAria": "Hunger Cheats",
+    "menuOpen": "Abrir menú",
+    "themeLight": "Cambiar a modo claro",
+    "languageSwitcherLabel": "Idioma",
+    "languageNames": {
+      "en": "English",
+      "es": "Español",
+      "de": "Deutsch",
+      "fr": "Français"
+    }
+  }
+}

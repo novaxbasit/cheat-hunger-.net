@@ -1,0 +1,95 @@
+{
+  "eyebrow": "Boutique",
+  "title": "Produits",
+  "subtitle": "Explorez Hunger Cheats et trois utilitaires sous licences distinctes. Cloud DMA est la dépendance documentée ; confirmez HUNGER pour les autres.",
+  "trust": [
+    "Exigences expliquées",
+    "Licences distinctes",
+    "Options au paiement externe"
+  ],
+  "featuredEyebrow": "Produit principal",
+  "from": "À partir de",
+  "priceLabel": "Prix",
+  "lifetime": "À vie",
+  "perMonth": "/ mois",
+  "utilitiesEyebrow": "Utilitaires",
+  "utilitiesTitle": "Plus d'outils que nous vendons",
+  "utilitiesDesc": "Chaque utilitaire est une licence séparée, avec sa page et son propre paiement.",
+  "chooserEyebrow": "Pas sûr ?",
+  "chooserTitle": "De quel produit ai-je besoin ?",
+  "chooserDesc": "Partez de la situation. Chaque ligne ouvre le produit qui correspond.",
+  "scenarios": [
+    {
+      "slug": "elite",
+      "need": "Je cherche ESP de joueurs, ressources, aimbot et radar pour HUNGER.",
+      "answer": "{cheatProduct}"
+    },
+    {
+      "slug": "hwid-spoofer",
+      "need": "Je souhaite évaluer un utilitaire d’identifiants pour un problème confirmé.",
+      "answer": "HWID Spoofer"
+    },
+    {
+      "slug": "cloud-dma",
+      "need": "Il me faut Cloud DMA séparé pour une version HUNGER compatible.",
+      "answer": "Cloud DMA"
+    },
+    {
+      "slug": "skin-changer",
+      "need": "Je veux des aperçus cosmétiques locaux dans un titre compatible.",
+      "answer": "Skin Changer"
+    }
+  ],
+  "compareEyebrow": "Comparer",
+  "compareTitle": "Comparez les produits côte à côte",
+  "compareDesc": "Comparez les fonctionnalités, la livraison et les prérequis. Les détails sont sur chaque page.",
+  "compareRows": [
+    {
+      "label": "Idéal pour",
+      "values": {
+        "elite": "ESP de joueurs, ressources, aimbot et radar",
+        "hwid-spoofer": "Un PC bloqué au niveau matériel",
+        "skin-changer": "Aperçus cosmétiques sur ce client",
+        "cloud-dma": "Infrastructure pour un PC"
+      }
+    },
+    {
+      "label": "Livraison",
+      "values": {
+        "elite": "Confirmez la livraison actuelle avec le support",
+        "hwid-spoofer": "Confirmez la livraison actuelle avec le support",
+        "skin-changer": "Confirmez la livraison actuelle avec le support",
+        "cloud-dma": "Installation guidée de Hyper-V"
+      }
+    },
+    {
+      "label": "Windows",
+      "values": {
+        "elite": "Windows 10 / 11",
+        "hwid-spoofer": "10 / 11, 64 bits, administrateur",
+        "skin-changer": "10 / 11, 64 bits",
+        "cloud-dma": "10 / 11, 64 bits"
+      }
+    },
+    {
+      "label": "Paramètres de sécurité",
+      "values": {
+        "elite": "HVCI, Isolation du noyau, TPM et Démarrage sécurisé activés",
+        "hwid-spoofer": "HVCI, TPM, Secure Boot activés",
+        "skin-changer": "HVCI, TPM, Secure Boot activés",
+        "cloud-dma": "Hyper-V et virtualisation du processeur requis"
+      }
+    }
+  ],
+  "ctaTitle": "Vous hésitez encore ?",
+  "ctaDesc": "Demandez titre, exigences ou fonction non résolue avant de choisir.",
+  "ctaSupport": "Demander au support",
+  "menuHeading": "Produits",
+  "menuViewAll": "Comparer tous les produits",
+  "menuTaglines": {
+    "elite": "ESP de joueurs, ressources, aimbot et radar",
+    "hwid-spoofer": "Passage identifiants disque, MAC et GPU",
+    "skin-changer": "Skins, tenues et couteaux à l'écran",
+    "cloud-dma": "Installation guidée de Hyper-V"
+  }
+}

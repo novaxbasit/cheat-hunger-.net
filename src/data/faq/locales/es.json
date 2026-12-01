@@ -1,0 +1,72 @@
+[
+  {
+    "id": "status",
+    "q": "¿Cómo confirmo la compatibilidad actual con HUNGER?",
+    "a": "Consulta con soporte la versión exacta del juego admitida antes de comprar o usar el software. La descripción no establece un estado en tiempo real ni un plazo de actualización."
+  },
+  {
+    "id": "after-buy",
+    "q": "¿Qué debo confirmar antes de pagar?",
+    "a": "Confirma la entrega, las condiciones de acceso y las instrucciones de instalación vigentes. La ficha no documenta un cargador, una tecla de menú ni una secuencia de instalación. Las opciones de compra están en el pago externo."
+  },
+  {
+    "id": "ban-risk",
+    "q": "¿Puedo recibir una sanción por usar Hunger Cheats?",
+    "a": "Sí. El software de trampas puede infringir las condiciones del juego y provocar sanciones en la cuenta. No se garantiza indetectabilidad ni protección contra bloqueos. Stream-proof no elimina ese riesgo."
+  },
+  {
+    "id": "platforms",
+    "q": "¿Qué versiones y ajustes de Windows se requieren?",
+    "a": "Se admiten Windows 10 y 11. HVCI, Aislamiento del núcleo, TPM y Arranque seguro deben estar activados. Cloud DMA también se requiere por separado para la funcionalidad completa en versiones compatibles."
+  },
+  {
+    "id": "license-move",
+    "q": "¿Cloud DMA está incluido con Hunger Cheats?",
+    "a": "La descripción identifica Cloud DMA como un requisito separado para la funcionalidad completa en versiones compatibles. No dice que esté incluido. Revisa su página y confirma todas las compras adicionales antes de pagar."
+  },
+  {
+    "id": "products-page",
+    "q": "¿Dónde puedo comparar los productos?",
+    "a": "Abre la <a href=\"/products/\">página de productos</a> para ver Hunger Cheats y las utilidades separadas. HWID Spoofer y Skin Changer no son dependencias documentadas ni productos con compatibilidad confirmada para HUNGER."
+  },
+  {
+    "id": "what-is-esp",
+    "q": "¿Qué muestra el ESP de recursos?",
+    "a": "Se anuncia para marcar recursos y objetos importantes. No se documentan las categorías, los filtros, el alcance ni la recolección. Consulta los <a href=\"/cheats/\">detalles de funciones</a> antes de dar por hecho una visualización concreta."
+  },
+  {
+    "id": "esp-vs-aim",
+    "q": "¿El módulo Melee significa aimbot cuerpo a cuerpo?",
+    "a": "No necesariamente. Aimbot y Melee son etiquetas anunciadas por separado. No se documentan alcance ampliado, ataques automáticos, asistencia de tiempo ni selección de objetivos cuerpo a cuerpo."
+  },
+  {
+    "id": "stream-proof",
+    "q": "¿Se garantiza que la superposición stream-proof quede oculta?",
+    "a": "No se documentan métodos de captura ni garantías de fiabilidad. Confirma con soporte tu aplicación y modo de captura. La visibilidad de la superposición es distinta de las sanciones del juego."
+  },
+  {
+    "id": "cloud-dma-what",
+    "q": "¿Qué proporciona Cloud DMA?",
+    "a": "Proporciona un entorno Hyper-V en un solo PC con instalación guiada y activación cifrada. Revisa los <a href=\"/cloud-dma/\">requisitos de Cloud DMA</a> y confirma las instrucciones de integración con HUNGER."
+  },
+  {
+    "id": "cloud-dma-requires",
+    "q": "¿Qué compras adicionales requiere Cloud DMA?",
+    "a": "GREENWARD, Static Server y AWS son necesarios y se compran por separado. También se indican Hyper-V, virtualización de CPU activada, al menos 8 GB de RAM y banda ancha estable; se recomiendan 16 GB de RAM."
+  },
+  {
+    "id": "hwid-when",
+    "q": "¿HWID Spoofer elimina una sanción de cuenta?",
+    "a": "No. La utilidad separada cambia los identificadores de dispositivo indicados e incluye un limpiador. No modifica sanciones de cuenta. Confirma la causa del error de acceso y la cobertura del título antes de comprar."
+  },
+  {
+    "id": "skin-visible",
+    "q": "¿Skin Changer añade objetos reales al inventario?",
+    "a": "No. Dibuja vistas cosméticas en tu pantalla en juegos compatibles. No se pueden intercambiar y no se espera que otros jugadores las vean. No se documenta compatibilidad con HUNGER."
+  },
+  {
+    "id": "blog-vs-cheats",
+    "q": "¿Dónde están las especificaciones completas?",
+    "a": "Consulta la <a href=\"/cheats/\">página del producto HUNGER</a> para evaluar funciones y requisitos de compra. Las guías responden preguntas concretas y no confirman capacidades no documentadas."
+  }
+]

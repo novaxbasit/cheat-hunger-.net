@@ -1,0 +1,72 @@
+[
+  {
+    "id": "status",
+    "q": "Comment vérifier la compatibilité actuelle avec HUNGER ?",
+    "a": "Demandez au support la version exacte du jeu prise en charge avant tout achat ou utilisation. La description ne fournit ni état en direct ni délai de mise à jour."
+  },
+  {
+    "id": "after-buy",
+    "q": "Que confirmer avant le paiement ?",
+    "a": "Vérifiez la livraison, les conditions d’accès et les instructions d’installation actuelles. Le descriptif ne documente ni lanceur, ni raccourci de menu, ni procédure d’installation. Les options sont proposées au paiement externe."
+  },
+  {
+    "id": "ban-risk",
+    "q": "Hunger Cheats peut-il entraîner un bannissement ?",
+    "a": "Oui. Un logiciel de triche peut enfreindre les conditions du jeu et entraîner des sanctions sur le compte. Aucune indétectabilité ni protection contre les bannissements n’est garantie. Stream-proof ne supprime pas ce risque."
+  },
+  {
+    "id": "platforms",
+    "q": "Quelles versions et protections Windows sont requises ?",
+    "a": "Windows 10 et 11 sont pris en charge. HVCI, Isolation du noyau, TPM et Démarrage sécurisé doivent être activés. Cloud DMA est requis séparément pour toutes les fonctions sur les versions compatibles."
+  },
+  {
+    "id": "license-move",
+    "q": "Cloud DMA est-il inclus avec Hunger Cheats ?",
+    "a": "La description présente Cloud DMA comme une exigence distincte pour toutes les fonctions sur les versions compatibles. Elle ne précise pas qu’il est inclus. Consultez sa page et confirmez les achats séparés avant de payer."
+  },
+  {
+    "id": "products-page",
+    "q": "Où comparer les produits ?",
+    "a": "La <a href=\"/products/\">page produits</a> présente Hunger Cheats et les utilitaires distincts. HWID Spoofer et Skin Changer ne sont ni des dépendances documentées ni des produits dont la compatibilité HUNGER est confirmée."
+  },
+  {
+    "id": "what-is-esp",
+    "q": "Qu’affiche l’ESP de ressources ?",
+    "a": "Il est annoncé pour repérer des ressources et objets essentiels. Les catégories, filtres, portée et modalités de collecte ne sont pas documentés. Consultez les <a href=\"/cheats/\">détails des fonctions</a> avant de supposer un affichage précis."
+  },
+  {
+    "id": "esp-vs-aim",
+    "q": "Le module Melee signifie-t-il un aimbot de mêlée ?",
+    "a": "Pas nécessairement. Aimbot et Melee sont des intitulés distincts. La portée accrue, les attaques automatiques, l’aide au timing et le ciblage en mêlée ne sont pas documentés."
+  },
+  {
+    "id": "stream-proof",
+    "q": "La surcouche stream-proof reste-t-elle toujours masquée ?",
+    "a": "Aucune méthode de capture ni garantie de fiabilité n’est documentée. Confirmez votre application et votre mode de capture avec le support. La visibilité de la surcouche est distincte des sanctions du jeu."
+  },
+  {
+    "id": "cloud-dma-what",
+    "q": "Que fournit Cloud DMA ?",
+    "a": "Un environnement Hyper-V sur un seul PC, avec installation guidée et activation chiffrée. Consultez les <a href=\"/cloud-dma/\">exigences Cloud DMA</a> et confirmez les instructions d’intégration HUNGER."
+  },
+  {
+    "id": "cloud-dma-requires",
+    "q": "Quels achats supplémentaires exige Cloud DMA ?",
+    "a": "GREENWARD, Static Server et AWS sont nécessaires et achetés séparément. Hyper-V, la virtualisation CPU activée, au moins 8 Go de RAM et une connexion stable sont aussi indiqués ; 16 Go de RAM sont recommandés."
+  },
+  {
+    "id": "hwid-when",
+    "q": "HWID Spoofer supprime-t-il une sanction de compte ?",
+    "a": "Non. Cet utilitaire distinct modifie les identifiants matériels indiqués et comprend un nettoyeur. Il ne modifie pas les sanctions de compte. Confirmez la cause de l’erreur et la prise en charge du jeu avant l’achat."
+  },
+  {
+    "id": "skin-visible",
+    "q": "Skin Changer ajoute-t-il de vrais objets à l’inventaire ?",
+    "a": "Non. Il affiche des aperçus cosmétiques locaux dans les jeux compatibles. Ils ne sont pas échangeables et les autres joueurs ne sont pas censés les voir. La prise en charge de HUNGER n’est pas documentée."
+  },
+  {
+    "id": "blog-vs-cheats",
+    "q": "Où trouver les spécifications complètes ?",
+    "a": "La <a href=\"/cheats/\">page du produit HUNGER</a> détaille les fonctions et exigences d’achat. Les guides répondent à des questions précises sans établir de capacités non documentées."
+  }
+]
